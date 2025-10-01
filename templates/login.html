@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/styles.css?v=2">
+    <title>Log In</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/" class="mainheading"><h1>Habbit Logger</h1></a>
+        <a href="/register" class="loginpagelink"><h1>Register</h1></a>
+    </header>
+
+    <div class="logindetails">
+        <form action="/login" method="post">
+
+            <div class="loginheading">
+                <h2>Log In</h2>
+            </div>
+
+            <div class="emailinputs">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Enter your Email" name="email" id="email" required>
+            </div>
+
+            <div class="passwordinputs">
+                <label for="password">Password</label>
+                <input type="password" placeholder="Enter your Password" id="password"
+                    name="password" required>
+                {% for error in login_errors: %}
+                <p class="showerrors">{{ error }}</p>
+                {% endfor %}
+            </div>
+
+            <div class="loginbtn">
+                <button type="submit">Login</button>
+            </div>
+
+            <div class="registerlink">
+                <a href="/register">No Account? Register Here!</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

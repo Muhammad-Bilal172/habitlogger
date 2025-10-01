@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/dashboardstyles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <a style="text-decoration: none;" href="/dashboard" class="mainheading">
+            <h1>Habbit Logger</h1>
+        </a>
+
+        <div class="right-buttons">
+            <form action="/delete">
+                <button class="addhabbit">
+                    <h1>Delete</h1>
+                </button>
+            </form>
+        </div>
+    </header>
+
+    <div class="mainhabbitdetails">
+        <h1>{{ data[1] }}</h1>
+        <p>{{ data[2] }}</p>
+        <p class="currentsteak" style="width: 12rem;">Completed Steak: {{ completed_steak }}</p>
+    </div>
+</body>
+</html>

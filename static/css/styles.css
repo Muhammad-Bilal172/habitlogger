@@ -1,0 +1,229 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f9f9f9, #e3f2f9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+html{
+    font-size: 15px;
+}
+
+/* Keep header as is */
+.header {
+    background-color: #48cae4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1px;
+    position: sticky;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.mainheading, .loginpagelink {
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    height: 3.5rem;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 0.7rem;
+    color: black;
+    border: 0;
+    padding-left: 0.34rem;
+    padding-right: 0.34rem;
+    text-decoration: none;
+}
+
+.mainheading:hover,
+.loginpagelink:hover {
+    transform: translateY(-2px);
+    background-color: black;
+    color: white;
+}
+
+/* Login/Register Card */
+.logindetails {
+    margin-top: 2.67rem;
+    margin-bottom: 3.34rem;
+    width: 26.67rem;
+    background: white;
+    border-radius: 1.34rem;
+    padding: 0 2rem 3rem 2rem;
+    box-shadow: 0 0.54rem 1.34rem #caf0f8;
+    transition: transform 0.3s;
+}
+
+.logindetails:hover {
+    transform: translateY(-5px);
+}
+
+/* Headings */
+.loginheading {
+    font-size: 1.67rem;
+    font-weight: bold;
+    margin-bottom: 0.67rem;
+    text-align: center;
+    color: #333;
+}
+
+/* Email Inputs */
+.emailinputs label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.34rem;
+    display: block;
+    color: #444;
+}
+
+.emailinputs input {
+    width: 100%;
+    margin-top: 0.54rem;
+    margin-bottom: 1rem;
+    height: 3rem;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 1.07rem;
+    padding-left: 0.8rem;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.emailinputs input:focus {
+    border-color: rgb(96, 230, 230);
+    box-shadow: 0 0 0.54rem rgba(96, 230, 230, 0.4);
+    outline: none;
+}
+
+/* Password Inputs */
+.passwordinputs label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.34rem;
+    display: block;
+    color: #444;
+}
+
+.passwordinputs input {
+    width: 100%;
+    margin-top: 0.54rem;
+    margin-bottom: 1rem;
+    height: 3rem;
+    border: 2px solid #ccc;
+    border-radius: 0.67rem;
+    font-size: 1.07rem;
+    padding-left: 0.8rem;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.passwordinputs input:focus {
+    border-color: rgb(96, 230, 230);
+    box-shadow: 0 0 0.54rem rgba(96, 230, 230, 0.4);
+    outline: none;
+}
+
+/* Register link */
+.registerlink {
+    display: block;
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.94rem;
+    color: #555;
+    transition: color 0.3s;
+}
+
+.registerlink a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.registerlink a:hover {
+    color: rgb(32, 191, 191);
+}
+
+/* Submit Button */
+.loginbtn button {
+    width: 100%;
+    height: 3rem;
+    margin-top: 1rem;
+    background: linear-gradient(135deg, rgb(96, 230, 230), rgb(32, 191, 191));
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0.27rem 0.67rem rgba(32, 191, 191, 0.3);
+}
+
+.loginbtn button:hover {
+    background: linear-gradient(135deg, rgb(32, 191, 191), rgb(15, 160, 160));
+    transform: translateY(-2px);
+    box-shadow: 0 0.4rem 0.94rem rgba(32, 191, 191, 0.4);
+}
+
+.showerrors{
+    color: red;
+    font-size: 0.94rem;
+}
+/* 
+@media (max-width: 768px){
+    html {
+    font-size: 12px;
+    width: 85%
+  }
+  .header{
+    width: 135%;
+  }
+  body{
+    width: 100%;
+  }
+  .mainheading{
+    margin-left: 7rem;
+  }
+  .logindetails{
+    margin-left: 5rem;
+    margin-top: 7rem;
+    padding-top: 2rem;
+    padding-bottom: 5rem;
+  }
+}
+ */
+
+
+
+ @media (max-width: 768px){
+  html {
+    font-size: 12px;
+  }
+  .header{
+    width: 100%;
+  }
+  body{
+    width: 100%;
+    
+  }
+  .mainheading{
+    margin-left: 1rem;
+  }
+  .logindetails{
+    margin: 2rem auto;
+    margin-top: 5rem;
+    width: 90%;
+    padding: 2rem 1rem;
+  }
+  .emailinputs input,
+  .passwordinputs input {
+    width: 100%;
+    max-width: 100%;
+  }
+}

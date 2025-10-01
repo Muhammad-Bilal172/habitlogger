@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/styles.css?v=2">
+    <title>Register</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/" class="mainheading"><h1>Habbit Logger</h1></a>
+        <a href="/login" class="loginpagelink"><h1>Log In</h1></a>
+    </header>
+
+    <div class="logindetails">
+        <form action="/register" method="post">
+
+            <div class="loginheading">
+                <h2>Register</h2>
+            </div>
+
+            <div class="emailinputs">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Enter Email" name="email" id="email" required>
+            </div>
+
+            <div class="passwordinputs">
+                <label for="password">Password</label>
+                <input type="password" placeholder="Password must be strong" id="password" 
+                    name="password" required>
+            </div>
+
+            <div class="passwordinputs">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" placeholder="Re-enter password" id="confirm-password"
+                    name="confirmpassword" required>
+                {% for error in register_errors: %}
+                <p class="showerrors">{{ error }}</p>
+                {% endfor %}
+            </div>
+
+            <div class="loginbtn">
+                <button type="submit">Register</button>
+            </div>
+
+        </form>
+        <div class="registerlink">
+            <a href="/login">Already Account! Try Log In</a>
+        </div>
+    </div>
+</body>
+</html>

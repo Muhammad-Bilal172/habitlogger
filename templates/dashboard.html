@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/dashboardstyles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <a href="/dashboard" class="mainheading">
+            <h1>Habbit Logger</h1>
+        </a>
+
+        <div class="right-buttons">
+            <form action="/logout">
+                <button class="loginpagelink">
+                    <h1>Log Out</h1>
+                </button>
+            </form>
+            <a href="/addhabbit" class="addhabbit">
+                <h1>Add Habbit</h1>
+            </a>
+        </div>
+    </header>
+
+    
+    {% if regular_data: %}
+    <div class="dashboardheading">
+        <h1>Dashboard</h1>
+    </div>
+    {% for i in regular_data: %}
+    <div class="habbitdetails">
+        <div class="row">
+            <div class="left">
+                <h2>{{ i[1] }}</h2>
+                <p>{{ i[2] }}</p>
+            </div>
+            <div class="right">
+                <form action="/details/{{ i[0] }}" method="post">
+                    <button class="detailsforhabbits">Details</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    {% else: %}
+    <h1 style="margin-left: 4rem;">Add habbits to see anything</h1>
+    {% endfor %}
+    {% endif %}
+
+    
+    {% if archeived_data: %}
+    <div class="archeiveheading">
+        <h1>Archeive</h1>
+    </div>
+    {% for i in archeived_data: %}
+    <div class="habbitdetails">
+        <div class="row">
+            <div class="left">
+                <h2>{{ i[1] }}</h2>
+                <p>{{ i[2] }}</p>
+            </div>
+            <div class="right">
+                <form action="/archeivedetails/{{ i[0] }}">
+                    <button class="detailsforhabbits">View</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+    {% endif %}
+</body>
+
+</html>

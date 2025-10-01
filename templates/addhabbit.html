@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/dashboardstyles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/dashboard">
+            <button class="mainheading"><h1>Habbit Logger</h1></button>
+        </a>
+    </header>
+    <form action="/dashboard" method="post">
+        <div class="habbitname">
+            <h1>Habbit Name</h1>
+            <input name="habbitname" class="habbitnameinput" type="text" placeholder="Enter your habbit">
+        </div>
+
+        <div class="habbitdescription">
+            <h1>Description</h1>
+            <textarea name="habbitdescription" class="habbitdescriptioninput" placeholder="Enter the description"></textarea>
+        </div>
+        <div class="dayscheckboxes">
+            <Label>Mon</Label>
+            <input type="checkbox" name="monday" value="1">
+            <Label>Tue</Label>
+            <input type="checkbox" name="tuesday" value="1">
+            <Label>Wed</Label>
+            <input type="checkbox" name="wednesday" value="1">
+            <Label>Thur</Label>
+            <input type="checkbox" name="thursday" value="1">
+            <Label>Fri</Label>
+            <input type="checkbox" name="friday" value="1">
+            <Label>Sat</Label>
+            <input type="checkbox" name="saturday" value="1">
+            <Label>Sun</Label>
+            <input type="checkbox" name="sunday" value="1">
+        </div>
+        <button type="submit" class="savebutton">Save</button>
+    </form>
+</body>
+</html>

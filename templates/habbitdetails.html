@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/dashboardstyles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <a style="text-decoration: none;" href="/dashboard" class="mainheading">
+            <h1>Habbit Logger</h1>
+        </a>
+
+        <div class="right-buttons">
+            <form action="/archeive">
+                <button class="addhabbit">
+                    <h1>Archeive</h1>
+                </button>
+            </form>
+        </div>
+    </header>
+
+    <div class="mainhabbitdetails" style="display: inline-block;">
+        <span>
+            <h1>{{ data[1] }}</h1>
+        </span>
+        <p>{{ data[2] }}</p>
+        <p class="currentsteak">Current Steak: {{ current_steak }}</p>
+        <Label>For Done </Label>
+        {% if todayname in list_of_days %}
+        {% if last_done_date == today %}
+        <p>✅ You already completed today's steak.</p>
+        {% else %}
+        <form action="/increasesteak" method="post">
+            <input type="hidden" value="1" name="todayDoneOrNot">
+            <button type="submit">Mark Done ✅</button>
+        </form>
+        {% endif %}
+        {% else %}
+        <p>Today is not a Steak Day</p>
+        {% endif %}
+
+
+    </div>
+
+    <script>
+        const checkbox = document.getElementById("rememberMe");
+
+        // Load saved state
+        checkbox.checked = localStorage.getItem("rememberMe") === "true";
+
+        // Save state on change
+        checkbox.addEventListener("change", () => {
+            localStorage.setItem("rememberMe", checkbox.checked);
+        });
+    </script>
+</body>
+
+</html>

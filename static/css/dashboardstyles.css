@@ -1,0 +1,326 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f9f9f9, #e3f2f9);
+    width: 100%;
+}
+
+html{
+    font-size: 19px;
+}
+
+.header {
+    background-color: #48cae4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1px;
+    position: sticky;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.right-buttons {
+    display: flex;
+    gap: 0.6rem;
+    margin-right: 1.2rem;
+}
+
+
+.mainheading {
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+    margin-left: 4rem;
+    height: 3.5rem;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 0.7rem;
+    color: black;
+    border: 0;
+    text-decoration: none;
+    padding-left: 0.34rem;
+    padding-right: 0.34rem;
+}
+
+.loginpagelink, .addhabbit {
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+    margin-right: 0.7rem;
+    height: 3.5rem;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 0.7rem;
+    color: black;
+    border: 0;
+    text-decoration: none;
+    padding-left: 0.34rem;
+    padding-right: 0.34rem;
+}
+
+.mainheading:hover,
+.loginpagelink:hover,
+.addhabbit:hover {
+    transform: translateY(-2px);
+    background-color: black;
+    color: white;
+}
+
+
+.dashboardheading{
+    margin-left: 4rem;
+}
+
+.habbitname{
+    margin-left: 4rem;
+}
+
+.habbitnameinput{
+    height: 4rem;
+    width: 53.34rem;
+    border-radius: 20px;
+    border: 2px solid #ccc;
+    padding-left: 1.34rem;
+    font-size: 1.34rem;
+}
+
+.habbitdescriptioninput:focus,
+.habbitnameinput:focus{
+    border-color: rgb(96, 230, 230);
+    box-shadow: 0 0 8px rgba(96, 230, 230, 0.4);
+    outline: none;
+}
+
+.habbitdescription{
+    margin-left: 4rem;
+}
+
+.habbitdescriptioninput{
+    height: 10rem;
+    width: 52.5rem;
+    border-radius: 20px;
+    border: 2px solid #ccc;
+    padding-left: 1.34rem;
+    font-size: 1.34rem;
+    padding-top: 0.67rem;
+    padding-right: 1rem;
+    padding-bottom: 0.67rem;
+}
+
+.savebutton{
+    margin-left: 4rem;
+    margin-top: 1.34rem;
+    height: 2.54rem;
+    width: 7.34rem;
+    font-size: 1.34rem;
+    border: 2px solid #ccc;
+    border-radius: 1.34rem;
+    cursor: pointer;
+    background: linear-gradient(135deg, rgb(96, 230, 230), rgb(32, 191, 191));
+    border: none;
+    color: white;
+}
+
+.savebutton:hover{
+    background: linear-gradient(135deg, rgb(32, 191, 191), rgb(15, 160, 160));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(32, 191, 191, 0.4);
+}
+
+.habbitdetails {
+    /* background-color: #f9f1e7; */
+    background-color: rgba(255,255,255,0.8); 
+    backdrop-filter: blur(5px);
+    margin-left: 4rem;
+    margin-bottom: 2rem;
+    width: 87%;
+    height: 8rem;
+    border-radius: 2rem;
+    padding: 1.34rem;
+    padding-bottom: 2.67rem;
+}
+
+.habbitdetails:hover{
+    transform: translateY(2px);
+    box-shadow: 0 8px 20px #caf0f8;
+    transition: transform 0.1s;
+}
+
+.detailsforhabbits {
+    height: 2.67rem;
+    width: 6rem;
+    height: 2.54rem;
+    width: 7.34rem;
+    font-size: 1.34rem;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    cursor: pointer;
+    background: linear-gradient(135deg, rgb(96, 230, 230), rgb(32, 191, 191));
+    border: none;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between; /* space between left text and right button */
+  align-items: center;            /* button will be vertically centered */
+}
+
+.left {
+  flex: 1; /* take up remaining space */
+}
+
+.left h2 {
+  margin: 0 0 0.54rem 0;  /* remove default margins, add small gap */
+}
+
+.left p {
+  margin: 0;
+  width: 55%;
+}
+
+.mainhabbitdetails{
+    margin-left: 4rem;
+    margin-top: 3.34rem;
+    margin-bottom: 3.34rem;
+    width: 90%;
+    height: 46.67rem;
+    background-color: white;
+    color: black;
+    border-radius: 3.34rem;
+    padding: 0.67rem 1.67rem;
+}
+
+.mainhabbitdetails:hover{
+    transform: translateY(2px);
+    box-shadow: 0 8px 20px #caf0f8;
+    transition: transform 0.1s;
+}
+
+.archeiveheading{
+    margin-left: 4rem;
+}
+
+.dayscheckboxes{
+    margin-left: 4rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.currentsteak{
+    background-color: rgb(156, 11, 156);
+    color: white;
+    height: 1.5rem;
+    width: 10rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 1.5rem;
+}
+
+/* @media (max-width: 1920px) {
+  html {
+    font-size: 7px;
+    width: 100%;
+  }
+  .habbitdetails{
+    width: 95%;
+  }
+} */
+
+/* @media (max-width: 1080px) {
+  html {
+    font-size: 7px;
+    width: 100%
+  }
+  .habbitdetails{
+    width: 95%;
+  }
+} */
+
+/* @media (max-width: 720px) {
+  html {
+    font-size: 7px;
+    width: 101.5%
+  }
+  .header{
+    width: 112%;
+  }
+  body{
+    width: 90%;
+  }
+  .habbitdetails{
+    width: 101%;
+  }
+} */
+/* 
+@media (max-width: 768px) {
+  html {
+    font-size: 12px;
+    width: 85%
+  }
+  .header{
+    width: 117.7%;
+  }
+  body{
+    width: 100%;
+  }
+  .habbitdetails{
+    width: 93%;
+  }
+  .habbitname,
+  .savebutton,
+  .habbitdescription,
+  .dayscheckboxes,
+  .mainhabbitdetails,
+  .mainheading,
+  .dashboardheading,
+  .habbitdetails,
+  .archeiveheading{
+    margin-left: 2rem;
+  }
+  .habbitdescriptioninput,
+  .habbitnameinput{
+    width: 24rem;
+  }
+} */
+
+
+
+@media (max-width: 768px) {
+  html {
+    font-size: 12px;
+  }
+  .header{
+    width: 100%;   /* ✅ Fix */
+  }
+  body{
+    width: 100%;
+  }
+  .habbitdetails{
+    width: 86%; 
+    margin-left: 1rem;   /* ✅ Inside screen */
+  }
+  .habbitname,
+  .savebutton,
+  .habbitdescription,
+  .dayscheckboxes,
+  .mainhabbitdetails,
+  .mainheading,
+  .dashboardheading,
+  .archeiveheading{
+    margin-left: 1rem;
+  }
+  .habbitdescriptioninput,
+  .habbitnameinput{
+    width: 80%;  
+    max-width: 100%;
+  }
+  .mainhabbitdetails{
+    width: 83%;
+  }
+}
