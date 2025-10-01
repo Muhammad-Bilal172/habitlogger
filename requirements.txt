@@ -4,3 +4,4 @@ jinja2
 psycopg2-binary
 bcrypt
 python-multipart
+itsdangerous>=2.1.2
